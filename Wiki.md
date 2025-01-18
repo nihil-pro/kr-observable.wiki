@@ -1,1 +1,0 @@
-* [Inheritance](https://github.com/nihil-pro/observable-class/wiki/Inheritance)
