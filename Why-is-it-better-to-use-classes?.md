@@ -62,12 +62,13 @@ suite
 
 As you can see – they are almost the same. 
 
-_The reason why the number of operations in the second test is significantly lower than in the first test is because I/O operations are relatively slow, and printing created objects to the console can take a long time._
+_The reason why the number of operations in the second test is significantly lower, is because I/O are relatively slow, and printing created objects to the console can take a long time._
 
 ## Reasons to use classes
 
 ### Classes provide more functionality
-1. [Static methods and properties](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)
+1. [Inheritance](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends)
 2. [Private methods and properties](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Private_properties)
-3. [Inheritance](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends)
+3. [Static methods and properties](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)
 4. [Static initialization blocks](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Static_initialization_blocks)
+These are very cool features unavailable in [Object literal initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer).
