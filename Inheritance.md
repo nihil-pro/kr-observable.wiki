@@ -39,6 +39,7 @@ class GasolineEngine extends Engine {
 }
 ```
 
+
 **You can use private properties as well**
 
 Private property can be accessed through parent 
