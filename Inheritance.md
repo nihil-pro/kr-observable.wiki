@@ -4,6 +4,7 @@ In [kr-observable](https://www.npmjs.com/package/kr-observable?activeTab=readme)
 ```javascript
 class Engine extends Observable {
   fuel = undefined // observable
+
   start() {}
   stop() {}
 }
@@ -26,6 +27,7 @@ class DieselEngine extends Engine {
 ```typescript
 class Engine extends Observable {
   fuel = undefined // observable
+
   start() {}
   stop() {}
 }
