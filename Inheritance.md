@@ -38,7 +38,7 @@ class GasolineEngine extends Engine {
   fuel = 'Gasoline' // non observable
 }
 ```
-
+<br />
 
 **You can use private properties as well**
 
