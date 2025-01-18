@@ -23,7 +23,7 @@ class DieselEngine extends Engine {
 }
 ```
 
-**You control excluded properties in an inherited class.**
+**You can control excluded properties in an inherited class.**
 ```typescript
 class Engine extends Observable {
   fuel = undefined // observable
