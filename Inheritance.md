@@ -32,6 +32,7 @@ class Engine extends Observable {
 
 class GasolineEngine extends Engine {
   static ignore = ['fuel']
+
   fuel = 'Gasoline' // non observable
 }
 ```
@@ -63,8 +64,9 @@ class Engine extends Observable {
 }
 
 class GasolineEngine extends Engine {
+
   start() {
-    if (!this.#secret) {}
+    if (!this.#secret) { return }
   }
 }
 
@@ -75,7 +77,8 @@ class DieselEngine extends Engine {
   #secret = 2
 
   start() {
-    if (!this.#secret) {}
+    if (!this.#secret) { return }
+    console.log(this.#secret)
   }
 }
 
