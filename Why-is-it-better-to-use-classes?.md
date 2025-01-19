@@ -73,7 +73,7 @@ _The reason why the number of operations in the second test is significantly low
 4. [Static initialization blocks](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Static_initialization_blocks)
 
 
-These are very cool features unavailable in object [literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer) initializer.
+These are very cool features unavailable in [object literal initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer).
 
 ### A little more strongly typed code
 First – when you use object literal, you need to write typescript interfaces to describe them
