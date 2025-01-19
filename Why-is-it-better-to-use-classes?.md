@@ -181,3 +181,6 @@ class Car {
 
 new Car(new GasStation()) // Error
 ```
+
+### And even more functionality
+[Decorators](https://github.com/tc39/proposal-decorators) will be available soon, which will give even more opportunities to classes
