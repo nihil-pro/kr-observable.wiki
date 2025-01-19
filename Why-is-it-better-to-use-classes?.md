@@ -2,7 +2,7 @@ There are several reasons why using classes is beneficial. Let's take a look at 
 But first, we need to answer the main question: **Are classes slow?**
 
 ## Are classes slow?
-No, they are not. Let me show you. To do that, i'll use simple benchmark.
+Let's see. To do this, we'll use a simple benchmark.
 ```javascript
 import Benchmark from 'benchmark';
 
@@ -75,3 +75,109 @@ _The reason why the number of operations in the second test is significantly low
 These are very cool features unavailable in [Object literal initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer).
 
 ### A little more strongly typed code
+First – when you use object literal, you need to write typescript interfaces to describe them
+```typescript
+interface EngineI {
+  fuel: string
+  start(): void
+  stop(): void
+}
+
+const engine: EngineI = {
+  fuel: 'Diesel',
+  start() {
+    // gives a spark
+  },
+  stop() {
+    // turns power off
+  },
+}
+```
+Second – you have no guarantee that the object that partially corresponds to the interface is actually what it seems to be.
+```typescript
+interface EngineI {
+  fuel: string
+  start(): void
+  stop(): void
+}
+
+interface GasStationI {
+  fuel: string
+  start(): void
+  stop(): void,
+}
+
+const engine: EngineI = {
+  fuel: 'Diesel',
+  start() {
+    // gives a spark
+  },
+  stop() {
+    // turns power off
+  },
+}
+
+const gasStation: GasStationI = {
+  fuel: 'Diesel',
+  start() {
+    // calculates how much fuel is filled up
+  },
+  stop() {
+    // takes money
+  },
+}
+
+function createCar(engine: EngineI) {}
+
+createCar(gasStation) // no typescript error
+createCar(engine) // no typescript error
+```
+
+When using classes you don't need interfaces at all, because class declaration can be used as type annotation:
+```tsx
+class Engine {
+  fuel = ''
+  start() {}
+  stop() {}
+}
+
+class Car {
+  constructor(engine: Engine) {
+    // ...
+  }
+}
+
+function checkEngine(engine: Engine) {
+  // ...
+}
+```
+And you can use `instanceof` to be sure what you're working with
+```typescript
+class Engine {
+  fuel = ''
+  start() {
+    // gives a spark
+  }
+  stop() {
+    // turns power off
+  }
+}
+
+class GasStation {
+  fuel = ''
+  start() {
+    // calculates how much fuel is filled up
+  }
+  stop() {
+    // takes money
+  }
+}
+
+class Car {
+  constructor(engine: Engine) {
+    if (!(engine instanceof Engine)) { throw new Error()}
+  }
+}
+
+new Car(new GasStation()) // Error
+```
