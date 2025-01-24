@@ -1,5 +1,5 @@
-There are several reasons why using classes is beneficial. Let's take a look at some of them. <br>
-But first, we need to answer the main question: **Are classes slow?**
+There are several reasons why using classes is beneficial. No only in [kr-observable](https://www.npmjs.com/package/kr-observable).
+Let's take a look at some of them, but first, we need to answer the main question: **Are classes slow?**
 
 ## Are classes slow?
 Let's see. To do this, we'll use a simple benchmark.
@@ -185,3 +185,6 @@ new Car(new GasStation()) // Error
 
 ### And even more functionality
 [Decorators](https://github.com/tc39/proposal-decorators) will be available soon, which will give even more opportunities to classes
+
+## How to work with classes even easier?
+Use [kr-transformer](https://www.npmjs.com/package/kr-transformer), [class-transformer](https://www.npmjs.com/package/class-transformer) or something similar.
