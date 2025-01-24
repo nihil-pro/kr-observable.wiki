@@ -1,4 +1,4 @@
-There are several reasons why using classes is beneficial. No only in [kr-observable](https://www.npmjs.com/package/kr-observable).
+There are several reasons why using classes is beneficial. No only in [kr-observable](https://www.npmjs.com/package/kr-observable).<br/>
 Let's take a look at some of them, but first, we need to answer the main question: **Are classes slow?**
 
 ## Are classes slow?
